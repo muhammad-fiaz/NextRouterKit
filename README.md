@@ -1,6 +1,4 @@
 # NextRouterKit
 
-NextRouterKit is a work in progress, undergoing active development.
-Users are cautioned that features, Configs, and stability may change.
-Exercise discretion in production use and regularly check for updates in the documentation and community discussions.
-For more information, please visit the [repository](https://github.com/muhammad-fiaz/NextRouterKit).
+> [!WARNING]
+> **Deprecated and discontinued:** NextRouterKit is no longer maintained or developed. The project has been discontinued, and no further releases, updates, bug fixes, or feature enhancements are planned. The npm package is being removed from publication. This repository is retained for historical reference.
